@@ -6,11 +6,21 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira%20Code&amp;weight=500&amp;size=14&amp;duration=2700&amp;pause=1050&amp;color=C4F784&amp;background=17152C&amp;center=true&amp;vCenter=true&amp;width=450&amp;height=34&amp;repeat=false&amp;lines=AI%20agents%20%26%20Odoo%20automation%3BLocal%20models%20%2F%20Python" width="450" height="34" alt="AI agents and Odoo automation · Local models and Python">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira%20Code&amp;weight=500&amp;size=14&amp;duration=2700&amp;pause=1050&amp;color=C4F784&amp;background=17152C&amp;center=true&amp;vCenter=true&amp;width=450&amp;height=34&amp;repeat=false&amp;lines=Information%20Technology%20%28IT%29%3BAI%20agents%20%2B%20Odoo%20automation" width="450" height="34" alt="Information Technology (IT) · AI agents and Odoo automation">
 </p>
 
-I build AI agents and ERP integrations, with a focus on Arabic-language workflows,
-local language models, and automation that people can review before it changes data.
+## About me
+
+I'm **7cc8**, and my field is **Information Technology (IT)**. I build AI agents
+and ERP integrations, with a focus on Python, local language models, and
+Arabic-language business workflows.
+
+- **Agent development.** Built a Python agent runtime that gives agents access
+  to specific tools and routes sensitive actions through an approval step.
+- **Odoo implementation.** Worked with Odoo 19 modules for Approvals, Time Off,
+  Attendance, Payroll, and Website. I prepared user guides and practical test
+  scenarios in Arabic and English.
+- **University capstone.** Led most of the development on a team AI project.
 
 ## Featured project
 
@@ -26,3 +36,9 @@ and requires a human approval step before supported writes.
 
 [Explore the repository](https://github.com/7cc8/odoo-hr-agents) ·
 [Suggest an improvement](https://github.com/7cc8/odoo-hr-agents/issues)
+
+## Selected GitHub contributions
+
+- [Improved the Odoo HR dashboard and Excel validation](https://github.com/7cc8/odoo-hr-agents/pull/1).
+- [Updated the setup and architecture documentation for the agent runtime](https://github.com/7cc8/odoo-hr-agents/pull/3).
+- [Added the MPL 2.0 license and contribution review files](https://github.com/7cc8/odoo-hr-agents/pull/5).
