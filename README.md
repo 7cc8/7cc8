@@ -32,7 +32,7 @@ and requires a human approval step before supported writes.
 
 [![Odoo 19](https://img.shields.io/badge/Odoo-19-7357aa?style=flat-square)](https://github.com/7cc8/odoo-hr-agents)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-315c8c?style=flat-square&logo=python&logoColor=white)](https://github.com/7cc8/odoo-hr-agents)
-[![License MPL 2.0](https://img.shields.io/badge/license-MPL--2.0-447055?style=flat-square)](https://github.com/7cc8/odoo-hr-agents#license)
+[![License MPL 2.0](https://img.shields.io/badge/license-MPL--2.0-447055?style=flat-square)](https://github.com/7cc8/odoo-hr-agents/blob/refactor/vanilla-agentic-ai-clean/LICENSE)
 
 [Explore the repository](https://github.com/7cc8/odoo-hr-agents) ·
 [Suggest an improvement](https://github.com/7cc8/odoo-hr-agents/issues)
